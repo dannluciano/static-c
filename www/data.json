@@ -1,0 +1,12 @@
+{
+  "server": "C Static Server",
+  "version": "1.0",
+  "status": "ok",
+  "features": [
+    "static files",
+    "html",
+    "css",
+    "javascript",
+    "json"
+  ]
+}
